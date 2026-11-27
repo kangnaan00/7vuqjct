@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지역별 예산 현황</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; background: #f5f5f7; color: #1d1d1f; padding: 32px 16px; }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 24px; text-align: center; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; max-width: 900px; margin: 0 auto 32px; }
+  .card { background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+  .card h2 { font-size: 16px; font-weight: 700; margin-bottom: 16px; color: #555; }
+  .row { display: flex; justify-content: space-between; font-size: 14px; padding: 6px 0; border-bottom: 1px solid #f0f0f0; }
+  .row:last-child { border-bottom: none; }
+  .row .label { color: #888; }
+  .row .value { font-weight: 500; }
+  .remain { font-size: 18px; font-weight: 700; color: #007aff; }
+  .remain-row { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 14px; border-top: 2px solid #f0f0f0; }
+  .remain-label { font-size: 13px; color: #888; }
+  .bar-wrap { height: 6px; background: #e8e8ed; border-radius: 3px; margin-top: 12px; overflow: hidden; }
+  .bar { height: 100%; background: #007aff; border-radius: 3px; }
+
+  .total-card { background: #1d1d1f; color: #fff; border-radius: 16px; padding: 24px; max-width: 900px; margin: 0 auto; }
+  .total-card .row { border-bottom-color: rgba(255,255,255,0.1); }
+  .total-card .label { color: rgba(255,255,255,0.6); }
+  .total-card .remain { color: #30d158; }
+  .total-card .remain-label { color: rgba(255,255,255,0.6); }
+  .total-card .bar-wrap { background: rgba(255,255,255,0.15); }
+  .total-card .bar { background: #30d158; }
+</style>
+</head>
+<body>
+<h1>지역별 예산 현황</h1>
+
+<div class="cards">
+
+  <div class="card">
+    <h2>🏙 성수 · 9명</h2>
+    <div class="row"><span class="label">예산</span><span class="value">5,500,000원</span></div>
+    <div class="row"><span class="label">집행</span><span class="value">5,250,000원</span></div>
+    <div class="bar-wrap"><div class="bar" style="width:95.5%"></div></div>
+    <div class="remain-row">
+      <span class="remain-label">남은 예산</span>
+      <span class="remain">250,000원</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎵 홍대 · 7명</h2>
+    <div class="row"><span class="label">예산</span><span class="value">4,000,000원</span></div>
+    <div class="row"><span class="label">집행</span><span class="value">3,230,000원</span></div>
+    <div class="bar-wrap"><div class="bar" style="width:80.75%"></div></div>
+    <div class="remain-row">
+      <span class="remain-label">남은 예산</span>
+      <span class="remain">770,000원</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🏛 명동 · 5명</h2>
+    <div class="row"><span class="label">예산</span><span class="value">3,000,000원</span></div>
+    <div class="row"><span class="label">집행</span><span class="value">2,580,000원</span></div>
+    <div class="bar-wrap"><div class="bar" style="width:86%"></div></div>
+    <div class="remain-row">
+      <span class="remain-label">남은 예산</span>
+      <span class="remain">420,000원</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎓 건대 · 5명</h2>
+    <div class="row"><span class="label">예산</span><span class="value">2,500,000원</span></div>
+    <div class="row"><span class="label">집행</span><span class="value">2,200,000원</span></div>
+    <div class="bar-wrap"><div class="bar" style="width:88%"></div></div>
+    <div class="remain-row">
+      <span class="remain-label">남은 예산</span>
+      <span class="remain">300,000원</span>
+    </div>
+  </div>
+
+</div>
+
+<div class="total-card">
+  <h2 style="color:#fff;margin-bottom:16px">합계 · 26명</h2>
+  <div class="row"><span class="label">총 예산</span><span class="value">15,000,000원</span></div>
+  <div class="row"><span class="label">총 집행</span><span class="value">13,260,000원</span></div>
+  <div class="bar-wrap"><div class="bar" style="width:88.4%"></div></div>
+  <div class="remain-row">
+    <span class="remain-label">총 남은 예산</span>
+    <span class="remain">1,740,000원</span>
+  </div>
+</div>
+
+</body>
+</html>
